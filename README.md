@@ -79,12 +79,48 @@ async with AsyncGroundsocial() as gs:
     data = await gs.call("bluesky.search.posts", q="python")
 ```
 
-## Framework integrations
 
-- LangChain: [langchain-groundsocial](https://github.com/shivanshmehendiratta/groundsocial-langchain)
-- More (LlamaIndex, CrewAI, Vercel AI SDK, OpenAI Agents SDK, Mastra, n8n):
-  [groundsocial-examples](https://github.com/shivanshmehendiratta/groundsocial-examples)
-- Any MCP client: `https://api.groundsocial.dev/mcp` ([docs](https://groundsocial.dev/docs/mcp))
+## Platforms
+
+One key and one prepaid credit balance cover 80+ platforms and about 690 endpoints. The most used:
+
+| Platform | What you can read |
+|---|---|
+| Reddit | Subreddits, posts with full comment trees, users, search |
+| X (Twitter) | Users, posts, timelines, replies, search (beta) |
+| TikTok | Profiles, videos, comments, search, transcripts |
+| Instagram | Profiles, posts, reels, comments |
+| YouTube | Videos, channels, comments, search, transcripts |
+| LinkedIn | Public profiles, companies, posts, jobs |
+| Facebook | Pages, posts and the Meta Ad Library |
+| Threads, Bluesky | Profiles, posts, search |
+| Hacker News, GitHub | Stories, comments, repos, users |
+| Google, Bing, Web | Search results and any page as clean Markdown |
+| Amazon, App Store, Google Play | Products, apps, reviews |
+
+The full list, with the price of every endpoint in credits, is free and needs no key:
+`GET https://api.groundsocial.dev/v1/platforms` ([browse it](https://groundsocial.dev/platforms)).
+100 free credits on signup, no card. Failed calls are refunded.
+
+## MCP server
+
+The same endpoints are also a hosted MCP server at `https://api.groundsocial.dev/mcp` for Claude, Cursor, ChatGPT,
+VS Code and any other MCP client. Setup: [groundsocial.dev/docs/mcp](https://groundsocial.dev/docs/mcp).
+
+## Links
+
+- Python tutorials for social data: https://groundsocial.dev/tutorials/python
+- Docs: https://groundsocial.dev/docs
+- Endpoint reference: https://groundsocial.dev/docs/api
+- Other integrations: [Python](https://github.com/groundsocial/groundsocial-python),
+  [JavaScript](https://github.com/groundsocial/groundsocial-js),
+  [LangChain](https://github.com/groundsocial/groundsocial-langchain),
+  [LlamaIndex](https://github.com/groundsocial/groundsocial-llamaindex),
+  [CrewAI](https://github.com/groundsocial/groundsocial-crewai),
+  [Vercel AI SDK](https://github.com/groundsocial/groundsocial-ai-sdk),
+  [n8n](https://github.com/groundsocial/n8n-nodes-groundsocial),
+  [agent skills](https://github.com/groundsocial/groundsocial-skills),
+  [MCP](https://github.com/groundsocial/groundsocial-mcp)
 
 ## Development
 
